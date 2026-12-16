@@ -25,3 +25,8 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Local SQLite database (binary, do not commit)
+kentuthank
+*.sqlite
+*.sqlite3

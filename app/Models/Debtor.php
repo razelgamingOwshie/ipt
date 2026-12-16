@@ -7,6 +7,8 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Debtor extends Model
 {
+    protected $guarded = [];
+
     public function loans(): HasMany
     {
         return $this->hasMany(Loan::class);

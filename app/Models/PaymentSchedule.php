@@ -8,6 +8,8 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class PaymentSchedule extends Model
 {
+    protected $guarded = [];
+
     public function loan(): BelongsTo
     {
         return $this->belongsTo(Loan::class);

@@ -7,6 +7,8 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class PaidPaymentSchedule extends Model
 {
+    protected $guarded = [];
+
     public function payment(): BelongsTo
     {
         return $this->belongsTo(Payment::class);

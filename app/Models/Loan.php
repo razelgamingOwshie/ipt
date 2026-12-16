@@ -8,6 +8,8 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Loan extends Model
 {
+    protected $guarded = [];
+
     public function debtor(): BelongsTo
     {
         return $this->belongsTo(Debtor::class);
@@ -18,7 +20,7 @@ class Loan extends Model
         return $this->hasMany(PaymentSchedule::class);
     }
 
-    public function getBalanceAttribute() { //balance
-        return $this->paymentSchedules->sum('balance');
+    public function getBalanceAttribute() // balance
+    {return $this->paymentSchedules->sum('balance');
     }
 }
